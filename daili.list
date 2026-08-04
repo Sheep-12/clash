@@ -28,10 +28,10 @@ DOMAIN,www.bingapis.com
 DOMAIN,fd.api.iris.microsoft.com
 DOMAIN,config.edge.skype.com
 # DOMAIN,graph.microsoft.com
-DOMAIN,mobile.events.data.microsoft.com
-DOMAIN-SUFFIX,edgeservices.bing.com
-DOMAIN,gateway.bingviz.microsoft.com
-DOMAIN,r.bing.com
+#DOMAIN,mobile.events.data.microsoft.com
+#DOMAIN-SUFFIX,edgeservices.bing.com
+#DOMAIN,gateway.bingviz.microsoft.com
+#DOMAIN,r.bing.com
 
 # Steam 社区 / 商店功能
 DOMAIN,gsa.apple.com
